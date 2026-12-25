@@ -1,0 +1,76 @@
+# Часовий пояс для щоденного оновлення квестів (о 00:00 за цим часом)
+timezone: "Europe/Kyiv"
+# Скільки квестів кожного рангу показується на дошці (максимум 21)
+daily-count: 21
+# Скільки квестів гравець може тримати одночасно
+max-active: 5
+# Множники нагород
+xp-mult: 1.0
+money-mult: 1.0
+# Групове завдання: ціль = базова * множник * кількість людей
+group-factor: 0.75
+# Скільки % цілі має зробити учасник групи, щоб отримати нагороду
+group-min-share: 5
+# Радіус біля трактирника (блоків), у якому працюють кнопки діалогу
+npc-radius: 8
+# Ім'я трактирника (для Citizens: збігається з іменем NPC, якщо його не прив'язано командою)
+npc-name: "Трактирник"
+# Команда виплати грошей. {player} і {amount} підставляються
+money-command: "eco give {player} {amount}"
+# Бій: скільки секунд після удару гравець вважається в бою
+combat-seconds: 10
+# Через скільки секунд зникає запрошення в групу
+invite-expire-seconds: 120
+
+# --- Ліцензія авантюриста ---
+# Матеріал предмета ліцензії і (за потреби) custom model data для картки з ресурспаку
+license-material: "BOOK"
+license-model-data: 1001
+# Звідки брати ім'я, прізвище й расу (потрібен PlaceholderAPI)
+first-name-placeholder: "%rrpnames_firstname%"
+last-name-placeholder: "%rrpnames_lastname%"
+# Запасний варіант, якщо RacesPlugin не знайдено: расу беремо з плейсхолдера
+race-placeholder: "%luckperms_meta_race%"
+
+# --- Валюта ---
+# Фізичні крони. material: будь-який Material. model-data: для текстури з ресурспаку (0 - вимкнено).
+coins:
+  copper:
+    material: "COPPER_INGOT"
+    model-data: 2001
+    name: "&6Мідна крона"
+  silver:
+    material: "IRON_NUGGET"
+    model-data: 2002
+    name: "&fСрібна крона"
+  gold:
+    material: "GOLD_NUGGET"
+    model-data: 2003
+    name: "&eЗолота крона"
+# Ім'я NPC Обмінника (Citizens). Команда для NPC: /npc command add exchange -p
+exchange-npc-name: "Обмінник"
+# Королівство гравця (KingdomsX, потрібен PlaceholderAPI)
+kingdom-placeholder: "%kingdoms_kingdom_name%"
+# Що плейсхолдер повертає, коли гравець без королівства (порожній рядок враховується автоматично)
+kingdom-none-values: ["none", "null", "-"]
+
+# --- Мішечок для крон ---
+# Мішечок відкривається правим кліком як меню на pouch-rows рядків (по 9 слотів). 2 рядки = до 1152 монет.
+# pouch-material: основа предмета (не змінюй без потреби: LEATHER конфліктує з паличкою WorldGuard).
+pouch-material: "RABBIT_HIDE"
+pouch-model-data: 2010
+pouch-name: "&6Мішечок для крон"
+pouch-rows: 2
+# Нагорода за квести тепер фізичні крони (money-command більше не використовується).
+
+# --- KingdomsX ---
+# Скільки монет коштує /k create. Рахується сума, здача повертається монетами.
+# Для довідки: 1 золота = 100 срібних = 10 000 мідних. Квести на початку дають 55-130 мідних, на вищих рангах до 11 200.
+kingdom-create-cost:
+  gold: 0
+  silver: 12
+  copper: 50
+# Скільки секунд діє підтвердження (команду /k create <назва> треба ввести двічі)
+kingdom-create-confirm-seconds: 20
+# Союзні королівства отримують один колір, після розриву кольори повертаються (alliance-colors.yml)
+alliance-colors: true

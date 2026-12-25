@@ -1,0 +1,1732 @@
+# База квестів. id не змінюйте в існуючих квестів: за ним зберігається прогрес.
+# type: kill (вбити істот), mine (добути блоки), item (принести предмети)
+# target: назви англійською (zombie, coal_ore, oak_log). Кілька цілей через |
+quests:
+  F01:
+    rank: F
+    type: kill
+    target: "zombie"
+    amount: 10
+    money: 80
+    xp: 20
+    name: "Полювання: Зомбі"
+  F02:
+    rank: F
+    type: kill
+    target: "skeleton"
+    amount: 8
+    money: 80
+    xp: 20
+    name: "Зачистка: Скелети"
+  F03:
+    rank: F
+    type: kill
+    target: "spider"
+    amount: 8
+    money: 80
+    xp: 20
+    name: "Патруль: Павуки"
+  F04:
+    rank: F
+    type: kill
+    target: "creeper"
+    amount: 4
+    money: 95
+    xp: 25
+    name: "Облава: Кріпери"
+  F05:
+    rank: F
+    type: kill
+    target: "cow"
+    amount: 8
+    money: 55
+    xp: 15
+    name: "Ловча справа: Корови"
+  F06:
+    rank: F
+    type: kill
+    target: "pig"
+    amount: 8
+    money: 55
+    xp: 15
+    name: "Полювання: Свині"
+  F07:
+    rank: F
+    type: kill
+    target: "sheep"
+    amount: 8
+    money: 55
+    xp: 15
+    name: "Зачистка: Вівці"
+  F08:
+    rank: F
+    type: kill
+    target: "chicken"
+    amount: 10
+    money: 55
+    xp: 15
+    name: "Патруль: Кури"
+  F09:
+    rank: F
+    type: kill
+    target: "zombie"
+    amount: 20
+    money: 130
+    xp: 30
+    name: "Облава: Зомбі"
+  F10:
+    rank: F
+    type: kill
+    target: "skeleton"
+    amount: 16
+    money: 130
+    xp: 30
+    name: "Ловча справа: Скелети"
+  F11:
+    rank: F
+    type: kill
+    target: "spider"
+    amount: 16
+    money: 120
+    xp: 30
+    name: "Полювання: Павуки"
+  F12:
+    rank: F
+    type: kill
+    target: "rabbit"
+    amount: 5
+    money: 65
+    xp: 15
+    name: "Зачистка: Кролики"
+  F13:
+    rank: F
+    type: mine
+    target: "oak_log|spruce_log|birch_log|jungle_log|acacia_log|dark_oak_log"
+    amount: 20
+    money: 65
+    xp: 15
+    name: "Видобуток: Деревина"
+  F14:
+    rank: F
+    type: mine
+    target: "oak_log|spruce_log|birch_log|jungle_log|acacia_log|dark_oak_log"
+    amount: 40
+    money: 105
+    xp: 25
+    name: "Шахта: Деревина"
+  F15:
+    rank: F
+    type: mine
+    target: "stone"
+    amount: 64
+    money: 80
+    xp: 20
+    name: "Розробка: Камінь"
+  F16:
+    rank: F
+    type: mine
+    target: "sand"
+    amount: 32
+    money: 65
+    xp: 15
+    name: "Копальня: Пісок"
+  F17:
+    rank: F
+    type: mine
+    target: "gravel"
+    amount: 32
+    money: 65
+    xp: 15
+    name: "Розвідка надр: Гравій"
+  F18:
+    rank: F
+    type: mine
+    target: "coal_ore"
+    amount: 16
+    money: 80
+    xp: 20
+    name: "Видобуток: Вугілля"
+  F19:
+    rank: F
+    type: mine
+    target: "coal_ore"
+    amount: 32
+    money: 120
+    xp: 30
+    name: "Шахта: Вугілля"
+  F20:
+    rank: F
+    type: mine
+    target: "dirt"
+    amount: 64
+    money: 50
+    xp: 10
+    name: "Розробка: Земля"
+  F21:
+    rank: F
+    type: mine
+    target: "sandstone"
+    amount: 32
+    money: 65
+    xp: 15
+    name: "Копальня: Пісковик"
+  F22:
+    rank: F
+    type: mine
+    target: "granite"
+    amount: 24
+    money: 65
+    xp: 15
+    name: "Розвідка надр: Граніт"
+  F23:
+    rank: F
+    type: mine
+    target: "diorite"
+    amount: 24
+    money: 65
+    xp: 15
+    name: "Видобуток: Діорит"
+  F24:
+    rank: F
+    type: item
+    target: "wheat"
+    amount: 32
+    money: 80
+    xp: 20
+    name: "Постачання: Пшениця"
+  F25:
+    rank: F
+    type: item
+    target: "bread"
+    amount: 8
+    money: 80
+    xp: 20
+    name: "Замовлення: Хліб"
+  F26:
+    rank: F
+    type: item
+    target: "carrot"
+    amount: 24
+    money: 70
+    xp: 20
+    name: "Контракт: Морква"
+  F27:
+    rank: F
+    type: item
+    target: "potato"
+    amount: 24
+    money: 70
+    xp: 20
+    name: "Торгова угода: Картопля"
+  F28:
+    rank: F
+    type: item
+    target: "cooked_beef"
+    amount: 12
+    money: 90
+    xp: 20
+    name: "Поставка: Смажена яловичина"
+  F29:
+    rank: F
+    type: item
+    target: "apple"
+    amount: 8
+    money: 80
+    xp: 20
+    name: "Постачання: Яблука"
+  F30:
+    rank: F
+    type: item
+    target: "oak_planks"
+    amount: 64
+    money: 70
+    xp: 20
+    name: "Замовлення: Дубові дошки"
+  F31:
+    rank: F
+    type: item
+    target: "stick"
+    amount: 64
+    money: 65
+    xp: 15
+    name: "Контракт: Палиці"
+  F32:
+    rank: F
+    type: item
+    target: "arrow"
+    amount: 32
+    money: 80
+    xp: 20
+    name: "Торгова угода: Стріли"
+  F33:
+    rank: F
+    type: item
+    target: "string"
+    amount: 16
+    money: 80
+    xp: 20
+    name: "Поставка: Нитки"
+  F34:
+    rank: F
+    type: item
+    target: "bone"
+    amount: 16
+    money: 80
+    xp: 20
+    name: "Постачання: Кістки"
+  F35:
+    rank: F
+    type: item
+    target: "feather"
+    amount: 16
+    money: 80
+    xp: 20
+    name: "Замовлення: Пір'я"
+  F36:
+    rank: F
+    type: item
+    target: "leather"
+    amount: 12
+    money: 90
+    xp: 20
+    name: "Контракт: Шкіра"
+  F37:
+    rank: F
+    type: item
+    target: "white_wool"
+    amount: 16
+    money: 80
+    xp: 20
+    name: "Торгова угода: Біла вовна"
+  E01:
+    rank: E
+    type: kill
+    target: "zombie"
+    amount: 25
+    money: 160
+    xp: 35
+    name: "Полювання: Зомбі"
+  E02:
+    rank: E
+    type: kill
+    target: "skeleton"
+    amount: 20
+    money: 160
+    xp: 35
+    name: "Зачистка: Скелети"
+  E03:
+    rank: E
+    type: kill
+    target: "spider"
+    amount: 20
+    money: 160
+    xp: 35
+    name: "Патруль: Павуки"
+  E04:
+    rank: E
+    type: kill
+    target: "creeper"
+    amount: 10
+    money: 190
+    xp: 40
+    name: "Облава: Кріпери"
+  E05:
+    rank: E
+    type: kill
+    target: "enderman"
+    amount: 3
+    money: 210
+    xp: 45
+    name: "Ловча справа: Ендермени"
+  E06:
+    rank: E
+    type: kill
+    target: "drowned"
+    amount: 10
+    money: 175
+    xp: 40
+    name: "Полювання: Потопельники"
+  E07:
+    rank: E
+    type: kill
+    target: "husk"
+    amount: 10
+    money: 175
+    xp: 40
+    name: "Зачистка: Хаски"
+  E08:
+    rank: E
+    type: kill
+    target: "witch"
+    amount: 3
+    money: 225
+    xp: 50
+    name: "Патруль: Відьми"
+  E09:
+    rank: E
+    type: kill
+    target: "slime"
+    amount: 8
+    money: 160
+    xp: 35
+    name: "Облава: Слизні"
+  E10:
+    rank: E
+    type: kill
+    target: "cave_spider"
+    amount: 10
+    money: 190
+    xp: 40
+    name: "Ловча справа: Печерні павуки"
+  E11:
+    rank: E
+    type: kill
+    target: "stray"
+    amount: 8
+    money: 190
+    xp: 40
+    name: "Полювання: Бродяги"
+  E12:
+    rank: E
+    type: kill
+    target: "zombie_villager"
+    amount: 5
+    money: 160
+    xp: 35
+    name: "Зачистка: Зомбі-селяни"
+  E13:
+    rank: E
+    type: mine
+    target: "coal_ore"
+    amount: 40
+    money: 160
+    xp: 35
+    name: "Видобуток: Вугілля"
+  E14:
+    rank: E
+    type: mine
+    target: "iron_ore"
+    amount: 16
+    money: 175
+    xp: 40
+    name: "Шахта: Залізна руда"
+  E15:
+    rank: E
+    type: mine
+    target: "oak_log|spruce_log|birch_log|jungle_log|acacia_log|dark_oak_log"
+    amount: 64
+    money: 190
+    xp: 40
+    name: "Розробка: Деревина"
+  E16:
+    rank: E
+    type: mine
+    target: "stone"
+    amount: 128
+    money: 190
+    xp: 40
+    name: "Копальня: Камінь"
+  E17:
+    rank: E
+    type: mine
+    target: "sandstone"
+    amount: 48
+    money: 145
+    xp: 30
+    name: "Розвідка надр: Пісковик"
+  E18:
+    rank: E
+    type: mine
+    target: "iron_ore"
+    amount: 32
+    money: 255
+    xp: 55
+    name: "Видобуток: Залізна руда"
+  E19:
+    rank: E
+    type: mine
+    target: "clay"
+    amount: 32
+    money: 160
+    xp: 35
+    name: "Шахта: Глина"
+  E20:
+    rank: E
+    type: mine
+    target: "sand"
+    amount: 64
+    money: 160
+    xp: 35
+    name: "Розробка: Пісок"
+  E21:
+    rank: E
+    type: item
+    target: "iron_ingot"
+    amount: 16
+    money: 175
+    xp: 40
+    name: "Постачання: Залізні зливки"
+  E22:
+    rank: E
+    type: item
+    target: "cooked_porkchop"
+    amount: 32
+    money: 160
+    xp: 35
+    name: "Замовлення: Смажена свинина"
+  E23:
+    rank: E
+    type: item
+    target: "bread"
+    amount: 24
+    money: 160
+    xp: 35
+    name: "Контракт: Хліб"
+  E24:
+    rank: E
+    type: item
+    target: "leather"
+    amount: 32
+    money: 190
+    xp: 40
+    name: "Торгова угода: Шкіра"
+  E25:
+    rank: E
+    type: item
+    target: "gunpowder"
+    amount: 16
+    money: 190
+    xp: 40
+    name: "Поставка: Порох"
+  E26:
+    rank: E
+    type: item
+    target: "slime_ball"
+    amount: 8
+    money: 190
+    xp: 40
+    name: "Постачання: Слизові кульки"
+  E27:
+    rank: E
+    type: item
+    target: "book"
+    amount: 16
+    money: 190
+    xp: 40
+    name: "Замовлення: Книги"
+  E28:
+    rank: E
+    type: item
+    target: "paper"
+    amount: 32
+    money: 160
+    xp: 35
+    name: "Контракт: Папір"
+  E29:
+    rank: E
+    type: item
+    target: "bucket"
+    amount: 2
+    money: 160
+    xp: 35
+    name: "Торгова угода: Відра"
+  E30:
+    rank: E
+    type: item
+    target: "cooked_chicken"
+    amount: 24
+    money: 160
+    xp: 35
+    name: "Поставка: Смажена курка"
+  D01:
+    rank: D
+    type: kill
+    target: "enderman"
+    amount: 8
+    money: 360
+    xp: 70
+    name: "Полювання: Ендермени"
+  D02:
+    rank: D
+    type: kill
+    target: "witch"
+    amount: 5
+    money: 390
+    xp: 80
+    name: "Зачистка: Відьми"
+  D03:
+    rank: D
+    type: kill
+    target: "pillager"
+    amount: 8
+    money: 360
+    xp: 70
+    name: "Патруль: Грабіжники"
+  D04:
+    rank: D
+    type: kill
+    target: "phantom"
+    amount: 6
+    money: 390
+    xp: 80
+    name: "Облава: Фантоми"
+  D05:
+    rank: D
+    type: kill
+    target: "slime"
+    amount: 15
+    money: 300
+    xp: 60
+    name: "Ловча справа: Слизні"
+  D06:
+    rank: D
+    type: kill
+    target: "cave_spider"
+    amount: 20
+    money: 360
+    xp: 70
+    name: "Полювання: Печерні павуки"
+  D07:
+    rank: D
+    type: kill
+    target: "stray"
+    amount: 15
+    money: 360
+    xp: 70
+    name: "Зачистка: Бродяги"
+  D08:
+    rank: D
+    type: kill
+    target: "husk"
+    amount: 20
+    money: 360
+    xp: 70
+    name: "Патруль: Хаски"
+  D09:
+    rank: D
+    type: kill
+    target: "drowned"
+    amount: 20
+    money: 360
+    xp: 70
+    name: "Облава: Потопельники"
+  D10:
+    rank: D
+    type: kill
+    target: "creeper"
+    amount: 20
+    money: 390
+    xp: 80
+    name: "Ловча справа: Кріпери"
+  D11:
+    rank: D
+    type: kill
+    target: "zombie"
+    amount: 50
+    money: 450
+    xp: 90
+    name: "Полювання: Зомбі"
+  D12:
+    rank: D
+    type: kill
+    target: "skeleton"
+    amount: 40
+    money: 450
+    xp: 90
+    name: "Зачистка: Скелети"
+  D13:
+    rank: D
+    type: mine
+    target: "iron_ore"
+    amount: 40
+    money: 330
+    xp: 65
+    name: "Видобуток: Залізна руда"
+  D14:
+    rank: D
+    type: mine
+    target: "redstone_ore"
+    amount: 24
+    money: 330
+    xp: 65
+    name: "Шахта: Червоний камінь"
+  D15:
+    rank: D
+    type: mine
+    target: "lapis_ore"
+    amount: 12
+    money: 360
+    xp: 70
+    name: "Розробка: Лазурит"
+  D16:
+    rank: D
+    type: mine
+    target: "gold_ore"
+    amount: 8
+    money: 360
+    xp: 70
+    name: "Копальня: Золота руда"
+  D17:
+    rank: D
+    type: mine
+    target: "coal_ore"
+    amount: 80
+    money: 330
+    xp: 65
+    name: "Розвідка надр: Вугілля"
+  D18:
+    rank: D
+    type: mine
+    target: "iron_ore"
+    amount: 64
+    money: 540
+    xp: 110
+    name: "Видобуток: Залізна руда"
+  D19:
+    rank: D
+    type: mine
+    target: "redstone_ore"
+    amount: 48
+    money: 450
+    xp: 90
+    name: "Шахта: Червоний камінь"
+  D20:
+    rank: D
+    type: mine
+    target: "lapis_ore"
+    amount: 24
+    money: 450
+    xp: 90
+    name: "Розробка: Лазурит"
+  D21:
+    rank: D
+    type: item
+    target: "gold_ingot"
+    amount: 16
+    money: 360
+    xp: 70
+    name: "Постачання: Золоті зливки"
+  D22:
+    rank: D
+    type: item
+    target: "redstone"
+    amount: 32
+    money: 300
+    xp: 60
+    name: "Замовлення: Червоний камінь"
+  D23:
+    rank: D
+    type: item
+    target: "lapis_lazuli"
+    amount: 24
+    money: 330
+    xp: 65
+    name: "Контракт: Лазурит"
+  D24:
+    rank: D
+    type: item
+    target: "ender_pearl"
+    amount: 4
+    money: 420
+    xp: 85
+    name: "Торгова угода: Перли Енду"
+  D25:
+    rank: D
+    type: item
+    target: "golden_carrot"
+    amount: 16
+    money: 360
+    xp: 70
+    name: "Поставка: Золоті моркви"
+  D26:
+    rank: D
+    type: item
+    target: "pumpkin_pie"
+    amount: 8
+    money: 300
+    xp: 60
+    name: "Постачання: Гарбузові пироги"
+  D27:
+    rank: D
+    type: item
+    target: "cooked_salmon"
+    amount: 16
+    money: 300
+    xp: 60
+    name: "Замовлення: Смажений лосось"
+  D28:
+    rank: D
+    type: item
+    target: "iron_ingot"
+    amount: 48
+    money: 420
+    xp: 85
+    name: "Контракт: Залізні зливки"
+  D29:
+    rank: D
+    type: item
+    target: "bookshelf"
+    amount: 2
+    money: 300
+    xp: 60
+    name: "Торгова угода: Книжкові полиці"
+  D30:
+    rank: D
+    type: item
+    target: "cake"
+    amount: 1
+    money: 300
+    xp: 60
+    name: "Поставка: Торти"
+  D31:
+    rank: D
+    type: item
+    target: "bone_meal"
+    amount: 32
+    money: 270
+    xp: 55
+    name: "Постачання: Кісткове борошно"
+  C01:
+    rank: C
+    type: kill
+    target: "blaze"
+    amount: 8
+    money: 660
+    xp: 130
+    name: "Полювання: Блейзи"
+  C02:
+    rank: C
+    type: kill
+    target: "zombified_piglin"
+    amount: 15
+    money: 550
+    xp: 110
+    name: "Зачистка: Зомбі-піглини"
+  C03:
+    rank: C
+    type: kill
+    target: "magma_cube"
+    amount: 12
+    money: 550
+    xp: 110
+    name: "Патруль: Магмові кубики"
+  C04:
+    rank: C
+    type: kill
+    target: "ghast"
+    amount: 2
+    money: 820
+    xp: 165
+    name: "Облава: Гасти"
+  C05:
+    rank: C
+    type: kill
+    target: "wither_skeleton"
+    amount: 3
+    money: 820
+    xp: 165
+    name: "Ловча справа: Скелети-візери"
+  C06:
+    rank: C
+    type: kill
+    target: "hoglin"
+    amount: 4
+    money: 720
+    xp: 145
+    name: "Полювання: Хоглини"
+  C07:
+    rank: C
+    type: kill
+    target: "piglin"
+    amount: 10
+    money: 660
+    xp: 130
+    name: "Зачистка: Піглини"
+  C08:
+    rank: C
+    type: kill
+    target: "enderman"
+    amount: 15
+    money: 720
+    xp: 145
+    name: "Патруль: Ендермени"
+  C09:
+    rank: C
+    type: kill
+    target: "witch"
+    amount: 8
+    money: 660
+    xp: 130
+    name: "Облава: Відьми"
+  C10:
+    rank: C
+    type: kill
+    target: "pillager"
+    amount: 15
+    money: 720
+    xp: 145
+    name: "Ловча справа: Грабіжники"
+  C11:
+    rank: C
+    type: kill
+    target: "vindicator"
+    amount: 6
+    money: 770
+    xp: 155
+    name: "Полювання: Месники"
+  C12:
+    rank: C
+    type: kill
+    target: "evoker"
+    amount: 1
+    money: 820
+    xp: 165
+    name: "Зачистка: Прикликачі"
+  C13:
+    rank: C
+    type: mine
+    target: "gold_ore"
+    amount: 20
+    money: 600
+    xp: 120
+    name: "Видобуток: Золота руда"
+  C14:
+    rank: C
+    type: mine
+    target: "lapis_ore"
+    amount: 24
+    money: 550
+    xp: 110
+    name: "Шахта: Лазурит"
+  C15:
+    rank: C
+    type: mine
+    target: "redstone_ore"
+    amount: 48
+    money: 550
+    xp: 110
+    name: "Розробка: Червоний камінь"
+  C16:
+    rank: C
+    type: mine
+    target: "iron_ore"
+    amount: 64
+    money: 660
+    xp: 130
+    name: "Копальня: Залізна руда"
+  C17:
+    rank: C
+    type: mine
+    target: "diamond_ore"
+    amount: 3
+    money: 770
+    xp: 155
+    name: "Розвідка надр: Діамантова руда"
+  C18:
+    rank: C
+    type: mine
+    target: "nether_quartz_ore"
+    amount: 24
+    money: 550
+    xp: 110
+    name: "Видобуток: Кварцова руда"
+  C19:
+    rank: C
+    type: mine
+    target: "nether_gold_ore"
+    amount: 32
+    money: 550
+    xp: 110
+    name: "Шахта: Незерова золота руда"
+  C20:
+    rank: C
+    type: mine
+    target: "glowstone"
+    amount: 16
+    money: 550
+    xp: 110
+    name: "Розробка: Світлокамінь"
+  C21:
+    rank: C
+    type: mine
+    target: "netherrack"
+    amount: 128
+    money: 440
+    xp: 90
+    name: "Копальня: Незерак"
+  C22:
+    rank: C
+    type: mine
+    target: "soul_sand"
+    amount: 32
+    money: 500
+    xp: 100
+    name: "Розвідка надр: Пісок душ"
+  C23:
+    rank: C
+    type: item
+    target: "diamond"
+    amount: 2
+    money: 770
+    xp: 155
+    name: "Постачання: Діаманти"
+  C24:
+    rank: C
+    type: item
+    target: "ender_pearl"
+    amount: 8
+    money: 720
+    xp: 145
+    name: "Замовлення: Перли Енду"
+  C25:
+    rank: C
+    type: item
+    target: "blaze_rod"
+    amount: 8
+    money: 720
+    xp: 145
+    name: "Контракт: Стрижні блейза"
+  C26:
+    rank: C
+    type: item
+    target: "glowstone_dust"
+    amount: 32
+    money: 550
+    xp: 110
+    name: "Торгова угода: Світлопил"
+  C27:
+    rank: C
+    type: item
+    target: "quartz"
+    amount: 32
+    money: 550
+    xp: 110
+    name: "Поставка: Кварц"
+  C28:
+    rank: C
+    type: item
+    target: "golden_apple"
+    amount: 2
+    money: 770
+    xp: 155
+    name: "Постачання: Золоті яблука"
+  C29:
+    rank: C
+    type: item
+    target: "emerald"
+    amount: 4
+    money: 660
+    xp: 130
+    name: "Замовлення: Смарагди"
+  C30:
+    rank: C
+    type: item
+    target: "magma_cream"
+    amount: 8
+    money: 600
+    xp: 120
+    name: "Контракт: Магмовий крем"
+  C31:
+    rank: C
+    type: item
+    target: "ghast_tear"
+    amount: 2
+    money: 820
+    xp: 165
+    name: "Торгова угода: Сльози гаста"
+  B01:
+    rank: B
+    type: kill
+    target: "wither_skeleton"
+    amount: 8
+    money: 1300
+    xp: 260
+    name: "Полювання: Скелети-візери"
+  B02:
+    rank: B
+    type: kill
+    target: "ghast"
+    amount: 5
+    money: 1300
+    xp: 260
+    name: "Зачистка: Гасти"
+  B03:
+    rank: B
+    type: kill
+    target: "piglin_brute"
+    amount: 2
+    money: 1500
+    xp: 300
+    name: "Патруль: Брутальні піглини"
+  B04:
+    rank: B
+    type: kill
+    target: "hoglin"
+    amount: 10
+    money: 1200
+    xp: 240
+    name: "Облава: Хоглини"
+  B05:
+    rank: B
+    type: kill
+    target: "vindicator"
+    amount: 12
+    money: 1300
+    xp: 260
+    name: "Ловча справа: Месники"
+  B06:
+    rank: B
+    type: kill
+    target: "evoker"
+    amount: 3
+    money: 1500
+    xp: 300
+    name: "Полювання: Прикликачі"
+  B07:
+    rank: B
+    type: kill
+    target: "blaze"
+    amount: 20
+    money: 1300
+    xp: 260
+    name: "Зачистка: Блейзи"
+  B08:
+    rank: B
+    type: kill
+    target: "enderman"
+    amount: 30
+    money: 1500
+    xp: 300
+    name: "Патруль: Ендермени"
+  B09:
+    rank: B
+    type: kill
+    target: "ravager"
+    amount: 1
+    money: 1600
+    xp: 320
+    name: "Облава: Спустошувачі"
+  B10:
+    rank: B
+    type: kill
+    target: "phantom"
+    amount: 15
+    money: 1200
+    xp: 240
+    name: "Ловча справа: Фантоми"
+  B11:
+    rank: B
+    type: kill
+    target: "guardian"
+    amount: 8
+    money: 1300
+    xp: 260
+    name: "Полювання: Стражі"
+  B12:
+    rank: B
+    type: kill
+    target: "magma_cube"
+    amount: 25
+    money: 1200
+    xp: 240
+    name: "Зачистка: Магмові кубики"
+  B13:
+    rank: B
+    type: mine
+    target: "diamond_ore"
+    amount: 6
+    money: 1300
+    xp: 260
+    name: "Видобуток: Діамантова руда"
+  B14:
+    rank: B
+    type: mine
+    target: "ancient_debris"
+    amount: 2
+    money: 1800
+    xp: 360
+    name: "Шахта: Давні уламки"
+  B15:
+    rank: B
+    type: mine
+    target: "emerald_ore"
+    amount: 4
+    money: 1500
+    xp: 300
+    name: "Розробка: Смарагдова руда"
+  B16:
+    rank: B
+    type: mine
+    target: "gold_ore"
+    amount: 40
+    money: 1200
+    xp: 240
+    name: "Копальня: Золота руда"
+  B17:
+    rank: B
+    type: mine
+    target: "nether_quartz_ore"
+    amount: 48
+    money: 1100
+    xp: 220
+    name: "Розвідка надр: Кварцова руда"
+  B18:
+    rank: B
+    type: mine
+    target: "obsidian"
+    amount: 12
+    money: 1300
+    xp: 260
+    name: "Видобуток: Обсидіан"
+  B19:
+    rank: B
+    type: mine
+    target: "glowstone"
+    amount: 32
+    money: 1100
+    xp: 220
+    name: "Шахта: Світлокамінь"
+  B20:
+    rank: B
+    type: mine
+    target: "netherrack"
+    amount: 256
+    money: 900
+    xp: 180
+    name: "Розробка: Незерак"
+  B21:
+    rank: B
+    type: mine
+    target: "blackstone"
+    amount: 128
+    money: 900
+    xp: 180
+    name: "Копальня: Чорний камінь"
+  B22:
+    rank: B
+    type: item
+    target: "diamond"
+    amount: 5
+    money: 1300
+    xp: 260
+    name: "Постачання: Діаманти"
+  B23:
+    rank: B
+    type: item
+    target: "emerald"
+    amount: 12
+    money: 1200
+    xp: 240
+    name: "Замовлення: Смарагди"
+  B24:
+    rank: B
+    type: item
+    target: "golden_apple"
+    amount: 4
+    money: 1300
+    xp: 260
+    name: "Контракт: Золоті яблука"
+  B25:
+    rank: B
+    type: item
+    target: "ender_pearl"
+    amount: 16
+    money: 1300
+    xp: 260
+    name: "Торгова угода: Перли Енду"
+  B26:
+    rank: B
+    type: item
+    target: "blaze_rod"
+    amount: 20
+    money: 1300
+    xp: 260
+    name: "Поставка: Стрижні блейза"
+  B27:
+    rank: B
+    type: item
+    target: "netherite_scrap"
+    amount: 2
+    money: 1800
+    xp: 360
+    name: "Постачання: Незеритовий злом"
+  B28:
+    rank: B
+    type: item
+    target: "ghast_tear"
+    amount: 3
+    money: 1300
+    xp: 260
+    name: "Замовлення: Сльози гаста"
+  B29:
+    rank: B
+    type: item
+    target: "magma_cream"
+    amount: 10
+    money: 1100
+    xp: 220
+    name: "Контракт: Магмовий крем"
+  B30:
+    rank: B
+    type: item
+    target: "gold_block"
+    amount: 4
+    money: 1200
+    xp: 240
+    name: "Торгова угода: Золоті блоки"
+  B31:
+    rank: B
+    type: item
+    target: "iron_block"
+    amount: 8
+    money: 1100
+    xp: 220
+    name: "Поставка: Залізні блоки"
+  A01:
+    rank: A
+    type: kill
+    target: "wither_skeleton"
+    amount: 16
+    money: 2340
+    xp: 455
+    name: "Полювання: Скелети-візери"
+  A02:
+    rank: A
+    type: kill
+    target: "ghast"
+    amount: 10
+    money: 2340
+    xp: 455
+    name: "Зачистка: Гасти"
+  A03:
+    rank: A
+    type: kill
+    target: "piglin_brute"
+    amount: 5
+    money: 2520
+    xp: 490
+    name: "Патруль: Брутальні піглини"
+  A04:
+    rank: A
+    type: kill
+    target: "vindicator"
+    amount: 25
+    money: 2520
+    xp: 490
+    name: "Облава: Месники"
+  A05:
+    rank: A
+    type: kill
+    target: "evoker"
+    amount: 6
+    money: 2520
+    xp: 490
+    name: "Ловча справа: Прикликачі"
+  A06:
+    rank: A
+    type: kill
+    target: "ravager"
+    amount: 3
+    money: 2700
+    xp: 525
+    name: "Полювання: Спустошувачі"
+  A07:
+    rank: A
+    type: kill
+    target: "guardian"
+    amount: 20
+    money: 2340
+    xp: 455
+    name: "Зачистка: Стражі"
+  A08:
+    rank: A
+    type: kill
+    target: "shulker"
+    amount: 5
+    money: 2700
+    xp: 525
+    name: "Патруль: Шалкери"
+  A09:
+    rank: A
+    type: kill
+    target: "hoglin"
+    amount: 20
+    money: 2340
+    xp: 455
+    name: "Облава: Хоглини"
+  A10:
+    rank: A
+    type: kill
+    target: "enderman"
+    amount: 50
+    money: 2700
+    xp: 525
+    name: "Ловча справа: Ендермени"
+  A11:
+    rank: A
+    type: kill
+    target: "blaze"
+    amount: 40
+    money: 2520
+    xp: 490
+    name: "Полювання: Блейзи"
+  A12:
+    rank: A
+    type: kill
+    target: "elder_guardian"
+    amount: 1
+    money: 3600
+    xp: 700
+    name: "Зачистка: Старійшини-стражі"
+  A13:
+    rank: A
+    type: mine
+    target: "diamond_ore"
+    amount: 12
+    money: 2340
+    xp: 455
+    name: "Видобуток: Діамантова руда"
+  A14:
+    rank: A
+    type: mine
+    target: "ancient_debris"
+    amount: 5
+    money: 2880
+    xp: 560
+    name: "Шахта: Давні уламки"
+  A15:
+    rank: A
+    type: mine
+    target: "emerald_ore"
+    amount: 8
+    money: 2520
+    xp: 490
+    name: "Розробка: Смарагдова руда"
+  A16:
+    rank: A
+    type: mine
+    target: "obsidian"
+    amount: 24
+    money: 2340
+    xp: 455
+    name: "Копальня: Обсидіан"
+  A17:
+    rank: A
+    type: mine
+    target: "nether_quartz_ore"
+    amount: 64
+    money: 2160
+    xp: 420
+    name: "Розвідка надр: Кварцова руда"
+  A18:
+    rank: A
+    type: mine
+    target: "gold_ore"
+    amount: 64
+    money: 2340
+    xp: 455
+    name: "Видобуток: Золота руда"
+  A19:
+    rank: A
+    type: mine
+    target: "glowstone"
+    amount: 64
+    money: 2160
+    xp: 420
+    name: "Шахта: Світлокамінь"
+  A20:
+    rank: A
+    type: item
+    target: "diamond"
+    amount: 12
+    money: 2340
+    xp: 455
+    name: "Постачання: Діаманти"
+  A21:
+    rank: A
+    type: item
+    target: "netherite_scrap"
+    amount: 4
+    money: 2880
+    xp: 560
+    name: "Замовлення: Незеритовий злом"
+  A22:
+    rank: A
+    type: item
+    target: "emerald"
+    amount: 24
+    money: 2340
+    xp: 455
+    name: "Контракт: Смарагди"
+  A23:
+    rank: A
+    type: item
+    target: "ghast_tear"
+    amount: 6
+    money: 2340
+    xp: 455
+    name: "Торгова угода: Сльози гаста"
+  A24:
+    rank: A
+    type: item
+    target: "shulker_shell"
+    amount: 2
+    money: 2880
+    xp: 560
+    name: "Поставка: Панцирі шалкера"
+  A25:
+    rank: A
+    type: item
+    target: "totem_of_undying"
+    amount: 1
+    money: 2880
+    xp: 560
+    name: "Постачання: Тотеми безсмертя"
+  A26:
+    rank: A
+    type: item
+    target: "diamond_block"
+    amount: 2
+    money: 2520
+    xp: 490
+    name: "Замовлення: Діамантові блоки"
+  A27:
+    rank: A
+    type: item
+    target: "golden_apple"
+    amount: 8
+    money: 2340
+    xp: 455
+    name: "Контракт: Золоті яблука"
+  A28:
+    rank: A
+    type: item
+    target: "ender_pearl"
+    amount: 32
+    money: 2340
+    xp: 455
+    name: "Торгова угода: Перли Енду"
+  S01:
+    rank: S
+    type: kill
+    target: "wither_skeleton"
+    amount: 30
+    money: 4480
+    xp: 840
+    name: "Полювання: Скелети-візери"
+  S02:
+    rank: S
+    type: kill
+    target: "ghast"
+    amount: 20
+    money: 4480
+    xp: 840
+    name: "Зачистка: Гасти"
+  S03:
+    rank: S
+    type: kill
+    target: "piglin_brute"
+    amount: 10
+    money: 4480
+    xp: 840
+    name: "Патруль: Брутальні піглини"
+  S04:
+    rank: S
+    type: kill
+    target: "ravager"
+    amount: 6
+    money: 4800
+    xp: 900
+    name: "Облава: Спустошувачі"
+  S05:
+    rank: S
+    type: kill
+    target: "shulker"
+    amount: 12
+    money: 4800
+    xp: 900
+    name: "Ловча справа: Шалкери"
+  S06:
+    rank: S
+    type: kill
+    target: "elder_guardian"
+    amount: 2
+    money: 5760
+    xp: 1080
+    name: "Полювання: Старійшини-стражі"
+  S07:
+    rank: S
+    type: kill
+    target: "evoker"
+    amount: 12
+    money: 4480
+    xp: 840
+    name: "Зачистка: Прикликачі"
+  S08:
+    rank: S
+    type: kill
+    target: "vindicator"
+    amount: 40
+    money: 4480
+    xp: 840
+    name: "Патруль: Месники"
+  S09:
+    rank: S
+    type: kill
+    target: "wither"
+    amount: 1
+    money: 9600
+    xp: 1800
+    name: "Облава: Візер"
+  S10:
+    rank: S
+    type: kill
+    target: "ender_dragon"
+    amount: 1
+    money: 11200
+    xp: 2100
+    name: "Ловча справа: Дракон Енду"
+  S11:
+    rank: S
+    type: kill
+    target: "guardian"
+    amount: 40
+    money: 4160
+    xp: 780
+    name: "Полювання: Стражі"
+  S12:
+    rank: S
+    type: mine
+    target: "diamond_ore"
+    amount: 24
+    money: 4160
+    xp: 780
+    name: "Видобуток: Діамантова руда"
+  S13:
+    rank: S
+    type: mine
+    target: "ancient_debris"
+    amount: 10
+    money: 5120
+    xp: 960
+    name: "Шахта: Давні уламки"
+  S14:
+    rank: S
+    type: mine
+    target: "emerald_ore"
+    amount: 16
+    money: 4480
+    xp: 840
+    name: "Розробка: Смарагдова руда"
+  S15:
+    rank: S
+    type: mine
+    target: "obsidian"
+    amount: 48
+    money: 4160
+    xp: 780
+    name: "Копальня: Обсидіан"
+  S16:
+    rank: S
+    type: mine
+    target: "end_stone"
+    amount: 128
+    money: 3200
+    xp: 600
+    name: "Розвідка надр: Камінь Енду"
+  S17:
+    rank: S
+    type: mine
+    target: "gold_ore"
+    amount: 100
+    money: 4160
+    xp: 780
+    name: "Видобуток: Золота руда"
+  S18:
+    rank: S
+    type: mine
+    target: "lapis_ore"
+    amount: 64
+    money: 3840
+    xp: 720
+    name: "Шахта: Лазурит"
+  S19:
+    rank: S
+    type: item
+    target: "netherite_ingot"
+    amount: 2
+    money: 5760
+    xp: 1080
+    name: "Постачання: Незеритові зливки"
+  S20:
+    rank: S
+    type: item
+    target: "diamond"
+    amount: 32
+    money: 4160
+    xp: 780
+    name: "Замовлення: Діаманти"
+  S21:
+    rank: S
+    type: item
+    target: "nether_star"
+    amount: 1
+    money: 8000
+    xp: 1500
+    name: "Контракт: Зорі Незеру"
+  S22:
+    rank: S
+    type: item
+    target: "elytra"
+    amount: 1
+    money: 8000
+    xp: 1500
+    name: "Торгова угода: Елітри"
+  S23:
+    rank: S
+    type: item
+    target: "totem_of_undying"
+    amount: 2
+    money: 4800
+    xp: 900
+    name: "Поставка: Тотеми безсмертя"
+  S24:
+    rank: S
+    type: item
+    target: "enchanted_golden_apple"
+    amount: 1
+    money: 6400
+    xp: 1200
+    name: "Постачання: Зачаровані золоті яблука"
+  S25:
+    rank: S
+    type: item
+    target: "diamond_block"
+    amount: 8
+    money: 4480
+    xp: 840
+    name: "Замовлення: Діамантові блоки"
+  S26:
+    rank: S
+    type: item
+    target: "netherite_scrap"
+    amount: 8
+    money: 4800
+    xp: 900
+    name: "Контракт: Незеритовий злом"
+  S27:
+    rank: S
+    type: item
+    target: "shulker_shell"
+    amount: 6
+    money: 4800
+    xp: 900
+    name: "Торгова угода: Панцирі шалкера"
+  S28:
+    rank: S
+    type: item
+    target: "heart_of_the_sea"
+    amount: 1
+    money: 6400
+    xp: 1200
+    name: "Поставка: Серця моря"
